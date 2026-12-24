@@ -1,12 +1,11 @@
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&insecure=0#SG   HYSTERIA2-TCP-NTLS - FDCSERVERS  66.90.116.144
-hysteria2://p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR@130.49.161.70:443?sni=hy2.aspidnet.xyz&insecure=0&obfs=salamander#HK   HYSTERIA2-TCP-NTLS  130.49.161.70
-hysteria2://6aab8efdf13945829ae3699c342be406@31.76.80.69:443?sni=fiproxy1.lockdwn.com&insecure=0&obfs=salamander#GB   HYSTERIA2-TCP-NTLS  31.76.80.69
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=0#PL   HYSTERIA2-TCP-NTLS - BlueVPS OU  91.211.27.231
-hysteria2://1798449136%3A4d35323b-a292-4fc3-b61d-2d9dc5b51cfe%3AeegxCTkvj8Go8eBjADsyWdKtLR37V7rjCujzjESokc0@84.38.185.57:36117?sni=us3.lumacache.com&insecure=1&obfs=salamander#RU   HYSTERIA2-TCP-NTLS - JSC Selectel  84.38.185.57
+hysteria2://f50c6965-df53-46fb-8015-bb7633af6835@45.132.245.195:57733?sni=qq.edgeo.site&insecure=1#DE   HYSTERIA2-TCP-NTLS - netcup GmbH  45.132.245.195
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net&insecure=0#SE   HYSTERIA2-TCP-NTLS - FDCSERVERS  50.7.38.243
 hysteria2://4e6e5846-ba8a-4282-8ba4-83f7512ea07a@31.56.184.37:37447?sni=sin.wolfrzb.com&insecure=0#TR   HYSTERIA2-TCP-NTLS - PENTECH BILISIM TEKNOLOJILERI SANAYI VE TICARET LIMITED SIRKETi  31.56.184.37
-hysteria2://f6808c61-2b23-4285-aec6-9bb2f74dc6dd@92.42.102.225:443?sni=fn.acekai.ru&insecure=1#FI   HYSTERIA2-TCP-NTLS - Oc Networks Limited  92.42.102.225
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.146:13337?insecure=1#US   HYSTERIA2-TCP-NTLS  128.254.186.146
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?sni=171.22.183.158&insecure=0#NL   HYSTERIA2-TCP-NTLS - BlueVPS OU  171.22.183.158
+hysteria2://1798449136%3A4d35323b-a292-4fc3-b61d-2d9dc5b51cfe%3AeegxCTkvj8Go8eBjADsyWdKtLR37V7rjCujzjESokc0@84.38.185.57:36117?sni=us3.lumacache.com&insecure=1&obfs=salamander#RU   HYSTERIA2-TCP-NTLS - JSC Selectel  84.38.185.57
+hysteria2://p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR@130.49.161.70:443?sni=hy2.aspidnet.xyz&insecure=0&obfs=salamander#HK   HYSTERIA2-TCP-NTLS  130.49.161.70
+hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.235.182.106:47751?sni=api.push.apple.com&insecure=1&obfs=salamander#NL   HYSTERIA2-TCP-NTLS - Akamai Connected Cloud  172.235.182.106
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?insecure=0#PL   HYSTERIA2-TCP-NTLS - BlueVPS OU  91.211.27.231
 hysteria2://00e78e31-8898-4bb9-a772-98338e9721c5@153.52.144.31:443/?sni=netherlands.b240i4.apruxdomain.site#@V2ray_Collector
 hysteria2://00e78e31-8898-4bb9-a772-98338e9721c5@153.52.144.32:443?insecure=0&sni=netherlands.b240i4.apruxdomain.site#@V2ray_Collector
 hysteria2://00e78e31-8898-4bb9-a772-98338e9721c5@153.52.144.32:443?sni=netherlands.b240i4.apruxdomain.site#@V2ray_Collector
