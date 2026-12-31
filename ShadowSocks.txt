@@ -935,11 +935,10 @@ ss://-DIGiV2RAY@185.146.173.59:80?path=/Digiv2ray-&security=none&encryption=none
 ss://-DIGiV2RAY@discord.gg:80?path=/Digiv2ray-&security=none&encryption=none&host=ædígí.RadioTeHran.oRG.&type=ws#MCI
 ss://00000000-0000-0001-0000-000000000000@136.148.83.70:443?security=tls&encryption=none&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=aszbk-ru-78dc.my-fade.cloud#Channel:@v2rayng3
 ss://00000000-0000-0001-0000-000000000000@81.163.22.114:443?security=tls&encryption=none&insecure=0&headerType=none&fp=ios&type=tcp&allowInsecure=0&sni=oecxdhvdfbmwptoldi.fcloudservices.lat#@meliproxyy
-ss://00000000-0000-0001-0000-000000000000@91.215.42.128:443?type=ws&encryption=none&flow=&host=cdn.dobrotogether.fun&path=%2Fsession-ws&security=tls&sni=cdn.dobrotogether.fun&alpn=http%2F1.1&fp=chrome#RU
-ss://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443?path=%2Fsession-ws&security=tls&alpn=http%2F1.1&encryption=none&host=cdn.dobrotogether.fun&fp=chrome&type=ws&allowInsecure=0&sni=cdn.dobrotogether.fun#RU
 ss://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443?path=%2Fsession-ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=cdn.dobrotogether.fun&fp=chrome&type=ws&allowInsecure=0&sni=cdn.dobrotogether.fun#%F0%9F%87%B7%F0%9F%87%BA%20%F0%9F%94%A5Join%2BTelegram%3A%40Farah_VPN%F0%9F%9F%A3
 ss://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443?path=%2Fsession-ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=cdn.dobrotogether.fun&fp=chrome&type=ws&allowInsecure=0&sni=cdn.dobrotogether.fun#@meliproxyy
 ss://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443?path=%2Fsession-ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=cdn.dobrotogether.fun&fp=chrome&type=ws&allowInsecure=0&sni=cdn.dobrotogether.fun#ar14n24b%20%20VL-WS-N/A%20%20XX%20118ms
+ss://00000000-0000-0001-0000-000000000000@cdn.playremote.stream:443?type=ws&encryption=none&flow=&host=cdn.playremote.stream&path=%2Fsession-ws&security=tls&sni=cdn.playremote.stream&alpn=http%2F1.1&fp=chrome#RU
 ss://00000000-0000-4000-8000-000000000000@159.69.162.184:42622/?type=ws&encryption=none&flow=&host=sub.mot.ip-ddns.com&path=%2F&security=tls&sni=sub.mot.ip-ddns.com&allowInsecure=1#%E2%98%A2%EF%B8%8F74%40oneclickvpnkeys
 ss://00000000-0000-4000-8000-000000000000@159.69.162.184:43233/?type=ws&encryption=none&flow=&host=sub.mot.ip-ddns.com&path=%2F&security=tls&sni=sub.mot.ip-ddns.com&allowInsecure=1#%E2%98%A2%EF%B8%8F56%40oneclickvpnkeys
 ss://00026cc2-d2a5-41b2-86a0-2c5fb2e5018d@104.17.242.183:443/?type=ws&encryption=none&flow=&host=sg.xyxy.dpdns.org&path=%2F00026cc2&security=tls&sni=sg.xyxy.dpdns.org&packetEncoding=xudp#43%F0%9F%8D%93%40oneclickvpnkeys
@@ -972,7 +971,6 @@ ss://0058c215-ab1e-400c-a403-b5b2fda7e846@172.67.164.242:8080/?type=ws&encryptio
 ss://0058c215-ab1e-400c-a403-b5b2fda7e846@172.67.69.236:8080/?type=ws&encryption=none&host=tr-cd.sublink-vip2.com&path=%2F#%F0%9F%87%A9%F0%9F%87%AA%20%7C%20%40WhiteDNS%20%7C%20DE10%7C23.3MB%2Fs%7CGPT%E2%81%BA-DE%7CGM-DE%7CCL-DE%7CSP-DE
 ss://0058c215-ab1e-400c-a403-b5b2fda7e846@178.104.29.84:2096/?type=grpc&encryption=none&serviceName=fast-domain-gb.dhbhvfbhfbvhfbvhfbhv.shop#%F0%9F%90%8A9%40oneclickvpnkeys
 ss://0058c215-ab1e-400c-a403-b5b2fda7e846@178.105.239.144:2096/?type=grpc&encryption=none&serviceName=fast-domain-gb.dhbhvfbhfbvhfbvhfbhv.shop#%F0%9F%90%8A7%40oneclickvpnkeys
-ss://0058c215-ab1e-400c-a403-b5b2fda7e846@199.232.197.131:80?path=%2F&security=none&encryption=none&host=max-gb1.global.ssl.fastly.net&type=ws#US
 ss://0058c215-ab1e-400c-a403-b5b2fda7e846@46.225.239.50:2096/?type=grpc&encryption=none&serviceName=fast-domain-gb.dhbhvfbhfbvhfbvhfbhv.shop#%F0%9F%90%8A3%40oneclickvpnkeys
 ss://0058c215-ab1e-400c-a403-b5b2fda7e846@fast-domain-gb.dhbhvfbhfbvhfbvhfbhv.shop:2095/?type=tcp&encryption=none&sni=www.speedtest.net&fp=chrome&security=reality&pbk=9nvQaypTgq2UZ_9wSUctYxStDRWNJqe3o9evmKc5UBE&sid=bc348c28dbc7b9f5#%F0%9F%A6%89%40FreeConfigForYou
 ss://0058c215-ab1e-400c-a403-b5b2fda7e846@pishdad.org:8080?path=/&security=none&encryption=none&host=tr-cd.sublink-vip2.com&type=ws#TEL;Father_vpn
@@ -998,3 +996,5 @@ ss://01-TELEGRAM-ID-%40conf0088@img.tworiverssoftware.com:8080?path=%2F&security
 ss://01-TELEGRAM-ID-%40conf0088@img.tworiverssoftware.com:8880?security=none&encryption=mlkem768x25519plus.native.0rtt.y1LFtwl62vI5oBFZWVQNDmIb-UDihAvJjoK9j32mQT8&host=www.bfvefootball.de&headerType=http&type=tcp&flow=xtls-rprx-vision#@meliproxyy
 ss://0110d1d5-12c2-4a80-bad9-8c33722e8699@141.193.213.20:80/?type=ws&encryption=none&flow=&host=lk.sahanwickramasinghe.shop#%40Hope_Net-join-us-on-Telegram
 ss://0110d1d5-12c2-4a80-bad9-8c33722e8699@170.114.45.6:80/?type=ws&encryption=none&flow=&host=lk.sahanwickramasinghe.shop&path=%2F#%40Hope_Net-join-us-on-Telegram
+ss://0132166f-e702-48ed-a9e7-b07af768faf8@103.160.204.251:8880/?type=ws&encryption=none&flow=&host=cf.d3z.net&path=%2FTelegram%F0%9F%87%A8%F0%9F%87%B3%20%40WangCai2%20%2F%3Fed%3D2560fp%3Dchrome#%F0%9F%A6%9186%40oneclickvpnkeys
+ss://0132166f-e702-48ed-a9e7-b07af768faf8@103.169.142.251:8880/?type=ws&encryption=none&flow=&host=cf.d3z.net&path=%2FTelegram%F0%9F%87%A8%F0%9F%87%B3%20%40WangCai2%20%2F%3Fed%3D2560#%F0%9F%8D%BF66%40oneclickvpnkeys
